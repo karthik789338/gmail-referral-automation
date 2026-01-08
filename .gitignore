@@ -1,0 +1,16 @@
+# secrets / tokens
+token.json
+credentials.json
+*.pem
+.env
+
+# outputs
+sent_log.csv
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.vscode/
