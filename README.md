@@ -155,4 +155,4 @@ It only skips recipients that have `status = sent` in the log, so `dry_run` entr
 ## Disclaimer ❗
 
 These email lists and code are explicitly for improving the chances of getting into a job or getting a referral.
-Do not misuse anything and do not spam anyone — respect their privacy and opt-out requests.
+Do not misuse anything and do not spam anyone - respect their privacy and opt-out requests.
